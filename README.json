@@ -21,7 +21,7 @@
                 "open_issues": 4844,
                 "owner": "w3c",
                 "repo": "csswg-drafts",
-                "stars": 4913,
+                "stars": 4916,
                 "topics": [
                   "css"
                 ]
@@ -41,7 +41,7 @@
                 "language": "Bikeshed",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T08:50:48Z",
-                "open_issues": 285,
+                "open_issues": 286,
                 "owner": "w3c",
                 "repo": "css-houdini-drafts",
                 "stars": 1883,
@@ -311,7 +311,7 @@
             "open_issues": 196,
             "owner": "less",
             "repo": "less.js",
-            "stars": 17000,
+            "stars": 16999,
             "topics": [
               "css",
               "language",
@@ -336,7 +336,7 @@
             "open_issues": 133,
             "owner": "sass",
             "repo": "sass",
-            "stars": 15379,
+            "stars": 15380,
             "topics": []
           },
           "first_seen": "2026-08-28T21:20:02.799Z"
@@ -384,10 +384,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T11:22:26Z",
-            "open_issues": 116,
+            "open_issues": 117,
             "owner": "tailwindlabs",
             "repo": "tailwindcss",
-            "stars": 98872,
+            "stars": 98958,
             "topics": [
               "css",
               "css-framework",
@@ -416,7 +416,7 @@
             "open_issues": 0,
             "owner": "material-components",
             "repo": "material-components-web",
-            "stars": 17023,
+            "stars": 17021,
             "topics": [
               "css",
               "javascript",
@@ -522,7 +522,7 @@
             "open_issues": 4,
             "owner": "troxler",
             "repo": "awesome-css-frameworks",
-            "stars": 9603,
+            "stars": 9605,
             "topics": [
               "awesome",
               "awesome-list",
@@ -583,7 +583,7 @@
             "open_issues": 22,
             "owner": "csstools",
             "repo": "sanitize.css",
-            "stars": 5311,
+            "stars": 5312,
             "topics": [
               "css",
               "normalization",
@@ -801,7 +801,7 @@
             "open_issues": 1,
             "owner": "grvcoelho",
             "repo": "css-styleguide",
-            "stars": 418,
+            "stars": 417,
             "topics": [
               "css",
               "naming-conventions",
@@ -916,7 +916,7 @@
             "open_issues": 21,
             "owner": "styledown",
             "repo": "styledown",
-            "stars": 666,
+            "stars": 664,
             "topics": []
           },
           "first_seen": "2026-08-28T21:20:02.799Z"
@@ -985,7 +985,7 @@
             "open_issues": 5,
             "owner": "styled-components",
             "repo": "styled-components",
-            "stars": 41038,
+            "stars": 41040,
             "topics": [
               "css",
               "css-in-js",
@@ -1096,7 +1096,7 @@
             "open_issues": 31,
             "owner": "webpack",
             "repo": "css-loader",
-            "stars": 4317,
+            "stars": 4318,
             "topics": [
               "css",
               "loader",
@@ -1311,7 +1311,7 @@
             "open_issues": 61,
             "owner": "keithclark",
             "repo": "selectivizr",
-            "stars": 1681,
+            "stars": 1680,
             "topics": []
           },
           "first_seen": "2026-08-28T21:20:02.799Z"
@@ -1471,7 +1471,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:42:10.403Z",
+    "last_updated": "2026-11-29T19:01:16.707Z",
     "original_repository_info": {
       "archived": false,
       "description": ":art: A curated contents of amazing CSS :)",
@@ -1483,7 +1483,7 @@
       "open_issues": 35,
       "owner": "awesome-css-group",
       "repo": "awesome-css",
-      "stars": 5674,
+      "stars": 5673,
       "topics": [
         "awesome",
         "awesome-list",

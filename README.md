@@ -70,8 +70,8 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 
 *Editor's drafts of CSS specifications*
 
-* [W3c/csswg-drafts](https://github.com/w3c/csswg-drafts) ⭐ 4,913 | 🐛 4,844 | 🌐 HTML | 📅 2026-11-27 - Mirror of CSS WG Editor Draft repository.
-* [W3c/css-houdini-drafts](https://github.com/w3c/css-houdini-drafts) ⭐ 1,883 | 🐛 285 | 🌐 Bikeshed | 📅 2026-11-27 - Mirror of Houdini WG Editor repository.
+* [W3c/csswg-drafts](https://github.com/w3c/csswg-drafts) ⭐ 4,916 | 🐛 4,844 | 🌐 HTML | 📅 2026-11-27 - Mirror of CSS WG Editor Draft repository.
+* [W3c/css-houdini-drafts](https://github.com/w3c/css-houdini-drafts) ⭐ 1,883 | 🐛 286 | 🌐 Bikeshed | 📅 2026-11-27 - Mirror of Houdini WG Editor repository.
 
 ## Parsers :mag:
 
@@ -91,8 +91,8 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 *Write CSS faster*
 
 * [PostCSS](https://github.com/postcss/postcss) ⭐ 28,981 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 - Transforming CSS with JS plugins.
-* [LESS](https://github.com/less/less.js) ⭐ 17,000 | 🐛 196 | 🌐 JavaScript | 📅 2026-11-16 - Backwards compatible with CSS, and the extra features it adds use existing CSS syntax.
-* [Sass](https://github.com/sass/sass) ⭐ 15,379 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-25 - Mature, stable, and powerful professional-grade CSS extension language.
+* [LESS](https://github.com/less/less.js) ⭐ 16,999 | 🐛 196 | 🌐 JavaScript | 📅 2026-11-16 - Backwards compatible with CSS, and the extra features it adds use existing CSS syntax.
+* [Sass](https://github.com/sass/sass) ⭐ 15,380 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-25 - Mature, stable, and powerful professional-grade CSS extension language.
 * [STYLIS](https://github.com/thysultan/stylis.js) ⭐ 1,769 | 🐛 18 | 🌐 JavaScript | 📅 2026-04-19 - Light-weight CSS preprocessor.
 * [Stylus](http://learnboost.github.io/stylus/) - Expressive, robust, feature-rich CSS language built for NodeJs.
 * [Vanilla Extract](https://vanilla-extract.style/) - Generate static CSS using Typescript. Write type‑safe, locally scoped classes, variables and themes.
@@ -101,7 +101,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 
 ## Frameworks :art:
 
-* [Tailwindcss](https://github.com/tailwindcss/tailwindcss) ⭐ 98,872 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-27 - A utility-first CSS framework for rapid UI development.
+* [Tailwindcss](https://github.com/tailwindcss/tailwindcss) ⭐ 98,958 | 🐛 117 | 🌐 TypeScript | 📅 2026-11-27 - A utility-first CSS framework for rapid UI development.
 * [Material-components-web](https://github.com/material-components/material-components-web) ⚠️ Archived - Modular and customizable Material Design UI components for the web.
 * [Shorthand Framework](https://github.com/shorthandcss/shorthand) ⭐ 256 | 🐛 17 | 🌐 SCSS | 📅 2022-12-10 - Feature rich CSS framework for the new decade.
 * [Strawberry](https://github.com/jfet97/strawberry) ⚠️ Archived - A set of common flexbox utilities focused on making your life easier and faster with nested flexboxes.
@@ -131,7 +131,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [Unsemantic](http://unsemantic.com/) - Fluid grid for mobile, tablet, and desktop.
 * [Wing](https://kbrsh.github.io/wing/) - A Minimal, Lightweight, Responsive framework.
 
-*[You can find more frameworks at "awesome-css-frameworks"](https://github.com/troxler/awesome-css-frameworks) ⭐ 9,603 | 🐛 4 | 🌐 CSS | 📅 2026-11-07*
+*[You can find more frameworks at "awesome-css-frameworks"](https://github.com/troxler/awesome-css-frameworks) ⭐ 9,605 | 🐛 4 | 🌐 CSS | 📅 2026-11-07*
 
 <sub>[⇧ back to top](#contents)</sub>
 
@@ -144,7 +144,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 ## Reset and Normalize
 
 * [Normalize](https://github.com/necolas/normalize.css) ⭐ 53,481 | 🐛 85 | 🌐 CSS | 📅 2024-06-12 - A set of CSS rules that provide better cross-browser consistency in the default styling of HTML elements.
-* [Sanitize.css](https://github.com/jonathantneal/sanitize.css/) ⭐ 5,311 | 🐛 22 | 🌐 CSS | 📅 2026-03-26 - A set of CSS rules that style with today’s best practices out-of-the-box.
+* [Sanitize.css](https://github.com/jonathantneal/sanitize.css/) ⭐ 5,312 | 🐛 22 | 🌐 CSS | 📅 2026-03-26 - A set of CSS rules that style with today’s best practices out-of-the-box.
 * [MiniReset.css](https://github.com/jgthms/minireset.css) ⭐ 2,798 | 🐛 16 | 🌐 JavaScript | 📅 2024-07-11 - A tiny modern CSS reset.
 * [Reseter.css](https://github.com/krishdevdb/reseter.css) ⭐ 1,272 | 🐛 0 | 🌐 CSS | 📅 2026-10-11 - A Futuristic CSS Reset/Normalizer. That Redifines Instead Of Preserving.
 * [Normalize-OpenType](https://github.com/kennethormandy/normalize-opentype.css) ⭐ 777 | 🐛 17 | 🌐 HTML | 📅 2017-09-01 - Adds OpenType features—ligatures, kerning, and more—to Normalize.css.
@@ -173,7 +173,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [Idiomatic CSS](https://github.com/necolas/idiomatic-css) ⭐ 6,631 | 🐛 7 | 📅 2022-12-21 by [Nicolas Gallagher](https://twitter.com/necolas)
 * [ThinkUp CSS Style Guide](https://github.com/ThinkUpLLC/ThinkUp/wiki/Code-Style-Guide:-CSS) ⭐ 3,259 | 🐛 181 | 🌐 PHP | 📅 2017-01-01 by ThinkUp
 * [Dropbox (S)CSS Style Guide](https://github.com/dropbox/css-style-guide) ⭐ 1,208 | 🐛 5 | 📅 2019-11-08 by Dropbox
-* [CSS Styleguide](https://github.com/grvcoelho/css) ⭐ 418 | 🐛 1 | 📅 2016-04-27 by [Guilherme Rv Coelho](https://github.com/grvcoelho)
+* [CSS Styleguide](https://github.com/grvcoelho/css) ⭐ 417 | 🐛 1 | 📅 2016-04-27 by [Guilherme Rv Coelho](https://github.com/grvcoelho)
 * [Code Guide](http://codeguide.co/) by [Mark Otto](https://twitter.com/mdo)
 * [CSS Guidelines](http://cssguidelin.es/) by [Harry Roberts](https://twitter.com/csswizardry)
 * [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) by Google
@@ -188,7 +188,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 
 * [AUI](http://docs.atlassian.com/aui/latest/docs) by Atlassian Design
 * [Design Elements](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours) by lonely planet
-* [Fluent UI](https://github.com/microsoft/fluentui) ⭐ 20,437 | 🐛 809 | 🌐 TypeScript | 📅 2026-11-28 by Microsoft
+* [Fluent UI](https://github.com/microsoft/fluentui) ⭐ 20,440 | 🐛 807 | 🌐 TypeScript | 📅 2026-11-29 by Microsoft
 * [GitHub CSS Style Guide](https://primer.github.io/) by Github
 * [Lighting Design System](https://www.lightningdesignsystem.com/) by Salesforce
 * [Patterns](https://ux.mailchimp.com/patterns) by MailChimp
@@ -206,7 +206,7 @@ View more style guides at [Website Style Guide Resources](http://styleguides.io/
 * [Sc5-styleguide](https://github.com/SC5/sc5-styleguide) ⚠️ Archived
 * [Styledocco](https://github.com/jacobrask/styledocco) ⭐ 1,061 | 🐛 48 | 🌐 JavaScript | 📅 2018-02-20
 * [mdcss](https://github.com/jonathantneal/mdcss) ⚠️ Archived
-* [Styledown](https://github.com/styledown/styledown) ⭐ 666 | 🐛 21 | 🌐 JavaScript | 📅 2017-07-21
+* [Styledown](https://github.com/styledown/styledown) ⭐ 664 | 🐛 21 | 🌐 JavaScript | 📅 2017-07-21
 * [Source](https://github.com/sourcejs/Source) ⭐ 543 | 🐛 51 | 🌐 JavaScript | 📅 2025-03-14
 * [Styledoc](https://github.com/Joony/styledoc/) ⭐ 7 | 🐛 5 | 🌐 JavaScript | 📅 2012-02-03
 
@@ -231,7 +231,7 @@ View more style guides at [Website Style Guide Resources](http://styleguides.io/
 
 ## CSS in JS
 
-* [Styled-components](https://github.com/styled-components/styled-components) ⭐ 41,038 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26
+* [Styled-components](https://github.com/styled-components/styled-components) ⭐ 41,040 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26
 * [Styled-jsx](https://github.com/zeit/styled-jsx) ⭐ 7,769 | 🐛 83 | 🌐 JavaScript | 📅 2026-06-09
 * [JSS](https://github.com/cssinjs/jss) ⭐ 7,040 | 🐛 218 | 🌐 JavaScript | 📅 2026-11-15
 * [Aphrodite](https://github.com/Khan/aphrodite) ⭐ 5,335 | 🐛 90 | 🌐 JavaScript | 📅 2025-07-24
@@ -251,7 +251,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 
 * [Prefixfree](https://github.com/LeaVerou/prefixfree) ⚠️ Archived - Break free from CSS prefix hell.
 * [PIE](https://github.com/lojjic/PIE) ⚠️ Archived - Allows Internet Explorer to recognize and render various CSS3 box decoration properties.
-* [Selectivizr](https://github.com/keithclark/selectivizr) ⭐ 1,681 | 🐛 61 | 🌐 JavaScript | 📅 2017-02-18 - A JavaScript utility that emulates CSS3 pseudo-classes and attribute selectors in Internet Explorer 6-8.
+* [Selectivizr](https://github.com/keithclark/selectivizr) ⭐ 1,680 | 🐛 61 | 🌐 JavaScript | 📅 2017-02-18 - A JavaScript utility that emulates CSS3 pseudo-classes and attribute selectors in Internet Explorer 6-8.
 * [Fixed-sticky](https://github.com/filamentgroup/fixed-sticky) ⚠️ Archived - A CSS position:sticky polyfill.
 * [Polyfill.js](https://github.com/philipwalton/polyfill/) ⚠️ Archived - A library to make creating CSS polyfills much easier.
 
@@ -405,4 +405,4 @@ Awesome CSS follows the [Contributor Covenant][contributor-covenant] Code of Con
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
